@@ -1,0 +1,5 @@
+{
+  "specification_url": "https://raw.githubusercontent.com/lightweight-clients/schemas/refs/heads/master/schemas/bitbucket-datacenter-api-9.4/openapi.json",
+  "local_specification_path": "../../schemas/schemas/bitbucket-datacenter-api-9.4/openapi.json",
+  "output_folder": "../output"
+}

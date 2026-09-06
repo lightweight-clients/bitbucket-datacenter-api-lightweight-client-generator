@@ -1,0 +1,13 @@
+{
+  "name": "@lightweight-clients/bitbucket-datacenter-api-lightweight-client-generator",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate-client": "node ./src/generator.mjs",
+    "start": "npm run generate-client"
+  },
+  "devDependencies": {
+    "@hey-api/openapi-ts": "0.77.0",
+    "typescript": "5.8.3"
+  }
+}
